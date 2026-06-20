@@ -1,0 +1,26 @@
+ pandas 
+ numpy 
+
+ sklearn.model_selection 
+ train_test_split
+ sklearn.preprocessing 
+ StandardScaler
+
+ sklearn.linear_model 
+ LinearRegression
+ sklearn.linear_model 
+ LogisticRegression
+
+ sklearn.neighbors 
+ KNeighborsClassifier
+ sklearn.tree 
+ DecisionTreeClassifier
+ sklearn.ensemble 
+ RandomForestClassifier
+
+ sklearn.metrics 
+ accuracy_score
+ sklearn.metrics 
+ mean_squared_error
+ sklearn.metrics 
+ confusion_matrix
